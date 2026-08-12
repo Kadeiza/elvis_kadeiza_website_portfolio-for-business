@@ -76,7 +76,11 @@ body {
   transition: background var(--transition), color var(--transition);
 }
 
-img { max-width: 100%; display: block; }
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 a   { color: var(--clr-accent); text-decoration: none; }
 button, input, textarea { font: inherit; }
 :focus-visible { outline: 3px solid rgba(124,117,255,0.65); outline-offset: 3px; }
@@ -255,7 +259,7 @@ nav {
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: center center;
   opacity: 0;
   transition: opacity 1.8s ease-in-out;
 }
@@ -369,7 +373,10 @@ nav {
   align-items: center;
 }
 
-.about-img-wrap { position: relative; }
+.about-img-wrap {
+  position: relative;
+  width: min(100%, 460px);
+}
 .about-img-wrap::before {
   content: '';
   position: absolute;
@@ -380,8 +387,8 @@ nav {
 }
 .about-img-wrap img {
   border-radius: var(--radius);
-  width: 90%;
-  aspect-ratio: 3/3;
+  width: 100%;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: top center;
   display: block;
@@ -672,7 +679,7 @@ nav {
   transition: border-color var(--transition), transform var(--transition);
   overflow: hidden;
   position: relative;
-  min-height: 260px;
+  min-height: clamp(280px, 26vw, 360px);
   display: flex;
   flex-direction: column;
 }
@@ -689,7 +696,7 @@ nav {
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: center center;
   opacity: 0;
   transition: opacity 1.4s ease-in-out;
 }
@@ -840,7 +847,7 @@ nav {
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: center center;
   opacity: 0;
   transition: opacity 1.4s ease-in-out;
 }
@@ -1175,7 +1182,11 @@ footer {
   .about-grid,
   .contact-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
 
-  .about-img-wrap { max-width: 300px; margin: 0 auto; }
+  .about-img-wrap { max-width: 380px; margin: 0 auto; }
+  .about-img-wrap img { aspect-ratio: 1 / 1; }
+
+  .service-card { min-height: clamp(300px, 58vw, 380px); }
+  .project-thumb { aspect-ratio: 4 / 3; }
 
   .form-row { grid-template-columns: 1fr; }
 
@@ -1196,6 +1207,10 @@ footer {
 
   .services-grid,
   .projects-grid { grid-template-columns: 1fr; }
+
+  .about-img-wrap { max-width: 320px; }
+  .service-card { min-height: 300px; }
+  .project-thumb { aspect-ratio: 1 / 1; }
 
   .hero-content { text-align: center; }
   .hero-content p { margin-left: auto; margin-right: auto; }
