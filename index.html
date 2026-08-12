@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elvis Kadeiza | ICT Specialist &amp; Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header id="site-header">
+    <nav class="container">
+      <a href="#hero" class="nav-logo">
+        <img src="asset/images/kadeiza.jpeg" alt="Elvis Kadeiza" class="nav-logo-img">
+        <span class="brand-name">Elvis <span class="brand-accent">Kadeiza</span></span>
+      </a>
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li class="nav-dropdown">
+          <a href="#projects" class="nav-dropdown-toggle">Projects <span class="nav-arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="#projects" data-filter="all">All Projects</a></li>
+            <li><a href="#projects" data-filter="delivered">✅ Delivered</a></li>
+            <li><a href="#projects" data-filter="pending">🔄 In Progress</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="theme-toggle-wrap">
+          <span class="theme-icon"></span>
+          <button class="theme-toggle" aria-label="Toggle theme"></button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="hero">
+      <div class="hero-bg-slider">
+        <div class="hero-slide" style="background-image:url('asset/images/home.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('asset/images/Home.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('asset/images/home web.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('asset/images/ICT.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('asset/images/Ict.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('asset/images/page.jpg')"></div>
+      </div>
+      <div class="hero-bg-overlay"></div>
+      <div class="container">
+        <div class="hero-content fade-in">
+          <span class="hero-tag">✅ Available for Hire</span>
+          <h1>Professional <span>ICT</span><br>Services You Can Trust.</h1>
+          <p>From web development and document support to hardware setup, networking, and software configuration — practical, dependable services tailored to your needs.</p>
+          <div class="hero-btns">
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
+          </div>
+          <div class="hero-scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Who I Am</p>
+          <h2 class="section-title">About <span>Me</span></h2>
+        </div>
+        <div class="about-grid fade-in">
+          <div class="about-img-wrap">
+            <img src="asset/images/kadeiza.jpeg" alt="Elvis Kadeiza" loading="lazy">
+          </div>
+          <div class="about-text">
+            <h3>Hi, I'm <span style="color:var(--clr-accent)">Elvis Kadeiza</span></h3>
+            <p class="about-role">Network &amp; Systems Administrator &middot; ICT Specialist &middot; Web Developer</p>
+            <p>I'm an Information Technology graduate with hands-on experience in IT support, system administration, Microsoft 365 deployment, and web development. I enjoy turning complex problems into simple, practical solutions that actually work.</p>
+            <p>My goal is to help individuals and businesses get the most out of technology &mdash; whether that's a secure network, a cloud backup system, a new website, or a well-written document.</p>
+            <div class="about-skills">
+              <span>Active Directory</span>
+              <span>Windows Server</span>
+              <span>Microsoft 365</span>
+              <span>OneDrive</span>
+              <span>TCP/IP &middot; DNS &middot; DHCP</span>
+              <span>Linux</span>
+              <span>HTML &middot; CSS &middot; PHP &middot; JS</span>
+              <span>Backup &amp; Recovery</span>
+              <span>IT Documentation</span>
+              <span>Network Troubleshooting</span>
+            </div>
+            <div class="stats">
+              <div class="stat" data-modal="experience" role="button" tabindex="0">
+                <strong>3+</strong>
+                <span>Years Exp.</span>
+                <small class="stat-hint">View history ↗</small>
+              </div>
+              <div class="stat" data-modal="projects-done" role="button" tabindex="0">
+                <strong>7+</strong>
+                <span>Projects Done</span>
+                <small class="stat-hint">View all ↗</small>
+              </div>
+              <div class="stat" data-modal="clients" role="button" tabindex="0">
+                <strong>9+</strong>
+                <span>Happy Clients</span>
+                <small class="stat-hint">View clients ↗</small>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Work With Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Services</p>
+          <h2 class="section-title">My <span>Services</span></h2>
+          <p class="section-sub">Professional ICT services across documentation, web development, hardware, software, networking, and digital marketing.</p>
+        </div>
+        <div class="filter-tabs fade-in" id="service-filters">
+          <button class="filter-btn active" data-svc="all">All</button>
+          <button class="filter-btn" data-svc="writing">✍️ Writing &amp; Docs</button>
+          <button class="filter-btn" data-svc="academic">🎓 Academic</button>
+          <button class="filter-btn" data-svc="web">🌐 Web &amp; Digital</button>
+          <button class="filter-btn" data-svc="technical">🛠️ Technical Support</button>
+          <button class="filter-btn" data-svc="software">⚙️ Software</button>
+          <button class="filter-btn" data-svc="hardware">🖥️ Hardware</button>
+          <button class="filter-btn" data-svc="networking">🔌 Networking</button>
+        </div>
+        <div class="services-grid" id="services-grid">
+          <div class="service-card fade-in" data-svc="writing">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/ATS C.V Writting /ATS C.V Writting.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/ATS C.V Writting /ATS C.V.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">📄</div>
+              <span class="svc-category-badge writing">Writing &amp; Docs</span>
+              <h3>ATS CV Writing</h3>
+              <p>Professionally crafted CVs optimised to pass Applicant Tracking Systems and land interviews faster.</p>
+              <div class="svc-sub-tags">
+                <span>Keyword Optimisation</span>
+                <span>ATS Friendly</span>
+                <span>Professional Layout</span>
+                <span>Tailored Content</span>
+                <span>Industry Specific</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card fade-in" data-svc="writing">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/ICT documentation/ICT Doc.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/ICT documentation/ICT Doc0.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">📋</div>
+              <span class="svc-category-badge writing">Writing &amp; Docs</span>
+              <h3>ICT Documentation</h3>
+              <p>Clear, structured technical documentation — user manuals, SOPs, network diagrams, and project reports.</p>
+              <div class="svc-sub-tags">
+                <span>User Manuals</span>
+                <span>SOPs</span>
+                <span>Network Diagrams</span>
+                <span>Project Reports</span>
+                <span>Technical Guides</span>
+                <span>Installation Guides</span>
+                <span>Configuration Guides</span>
+                <span>Maintenance Guides</span>
+                <span>Troubleshooting Guides</span>
+                <span>Knowledge Base Articles</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card fade-in" data-svc="academic">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Academic writting/academic writting.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Academic writting/academic Writting.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Academic writting/Academic writting.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🎓</div>
+              <span class="svc-category-badge academic">Academic</span>
+              <h3>Academic Support</h3>
+              <p>Structured support with research, proofreading, formatting, referencing, and presentation preparation for learners at every level.</p>
+              <div class="svc-sub-tags">
+                <span>Essays &amp; Reports</span>
+                <span>Research Papers</span>
+                <span>Thesis Formatting</span>
+                <span>Literature Reviews</span>
+                <span>Case Studies</span>
+                <span>Proposals</span>
+                <span>Coursework</span>
+                <span>Reflective Writing</span>
+                <span>Annotated Bibliographies</span>
+                <span>Lab Reports</span>
+                <span>Business Plans</span>
+                <span>Presentations</span>
+                <span>Minutes Writing</span>
+              </div>
+            </div>
+          </div>
+          <div class="service-card fade-in" data-svc="web">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Web development/web development.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Web development/images.jpeg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Web development/istockphoto-1371339413-612x612.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🌐</div>
+              <span class="svc-category-badge web">Web &amp; Digital</span>
+              <h3>Web Development</h3>
+              <p>Custom, responsive websites and web apps built for performance, SEO, and great user experience.</p>
+            </div>
+          </div>
+          <div class="service-card fade-in" data-svc="web">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Marketing website Creation/Marketing Web.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Marketing website Creation/Marketing web0.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🏪</div>
+              <span class="svc-category-badge web">Web &amp; Digital</span>
+              <h3>Marketing Website Creation</h3>
+              <p>High-converting landing pages and business websites designed to attract leads and grow your brand online.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="web">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Portfolio Creation/portfolio.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Portfolio Creation/Portfolio.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🎓</div>
+              <span class="svc-category-badge web">Web &amp; Digital</span>
+              <h3>Portfolio Creation</h3>
+              <p>Professional portfolio websites for IT students, business students, and all other disciplines — showcase your work with confidence.</p>
+              <div class="svc-sub-tags"><span>IT Students</span><span>Business Students</span><span>All Disciplines</span></div>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="web">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/social media marketing &amp; managemant/social media marketing image.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/social media marketing &amp; managemant/Social media .jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/social media marketing &amp; managemant/social media management.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/social media marketing &amp; managemant/social m.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">📣</div>
+              <span class="svc-category-badge web">Web &amp; Digital</span>
+              <h3>Social Media Marketing &amp; Management</h3>
+              <p>Strategy, content creation, scheduling, and analytics across Facebook, Instagram, LinkedIn, TikTok, and X.</p>
+              <div class="svc-sub-tags"><span>Marketing</span><span>Management</span><span>Analytics</span></div>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="software">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/OS Installation/O.S Installation.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/OS Installation/OS.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/OS Installation/OS0.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">💿</div>
+              <span class="svc-category-badge software">Software</span>
+              <h3>OS Installation</h3>
+              <p>Clean installation and configuration of Windows and Kali Linux — dual-boot setups available.</p>
+              <div class="svc-sub-tags"><span>Windows</span><span>Kali Linux</span><span>Dual Boot</span></div>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="software">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/software installation and configuration/software installation.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/software installation and configuration/software configuration.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/software installation and configuration/Software installation.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">⚙️</div>
+              <span class="svc-category-badge software">Software</span>
+              <h3>Software Installation &amp; Configuration</h3>
+              <p>Installation, licensing, and configuration of productivity suites, security tools, dev environments, and more.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="software">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Data backup and Recovery/Data Backup.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Data backup and Recovery/data recovery.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Data backup and Recovery/Data Recovery.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🗄️</div>
+              <span class="svc-category-badge software">Software</span>
+              <h3>Data Backup &amp; Recovery</h3>
+              <p>Automated backup solutions and professional data recovery from failed drives, corrupted files, and accidental deletions.</p>
+              <div class="svc-sub-tags"><span>Backup</span><span>Recovery</span><span>Cloud &amp; Local</span></div>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="technical">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/techinical support/Technical support.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🛠️</div>
+              <span class="svc-category-badge technical">Technical Support</span>
+              <h3>Technical Support</h3>
+              <p>Reliable end-user support for hardware, software, system setup, troubleshooting, and everyday IT issues.</p>
+              <div class="svc-sub-tags"><span>IT Support</span><span>Troubleshooting</span><span>System Setup</span></div>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="technical">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Remote/remote.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Remote/remote .jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🖥️</div>
+              <span class="svc-category-badge technical">Technical Support</span>
+              <h3>Remote Support</h3>
+              <p>Convenient remote assistance for software issues, system configuration, updates, and guided troubleshooting.</p>
+              <div class="svc-sub-tags"><span>Remote Assistance</span><span>Software Support</span><span>Guided Setup</span></div>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="hardware">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Hardware installation and configuration/hardware installation.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Hardware installation and configuration/hardware configuration.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Hardware installation and configuration/Hardware installation.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🖥️</div>
+              <span class="svc-category-badge hardware">Hardware</span>
+              <h3>Hardware Installation &amp; Configuration</h3>
+              <p>Assembly, upgrades, and configuration of desktops, laptops, servers, printers, and peripherals.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-in" data-svc="networking">
+            <div class="svc-bg-slider">
+              <div class="svc-slide" style="background-image:url('asset/images/Network setup configuration and troubleshooting/Network setup.jpg')"></div>
+              <div class="svc-slide" style="background-image:url('asset/images/Network setup configuration and troubleshooting/network configuration.jpg')"></div>
+            </div>
+            <div class="svc-overlay"></div>
+            <div class="svc-content">
+              <div class="service-icon">🔌</div>
+              <span class="svc-category-badge networking">Networking</span>
+              <h3>Network Setup, Configuration &amp; Troubleshooting</h3>
+              <p>LAN/WAN design, router and switch configuration, Wi-Fi setup, VPN, and on-site or remote troubleshooting.</p>
+              <div class="svc-sub-tags"><span>Setup</span><span>Configuration</span><span>Troubleshooting</span></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Services pricing notice -->
+        <div class="services-notice fade-in">
+          <div class="services-notice-icon">💬</div>
+          <div class="services-notice-body">
+            <p>All services are available at a <strong>negotiable price</strong> depending on the type, scope, and urgency of the work. Reach out by call, email, or WhatsApp and let’s discuss what works best for you.</p>
+            <a href="#contact" class="btn btn-primary services-notice-btn">Get in Touch</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section id="projects">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">My Work</p>
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+          <p class="section-sub">A selection of work I'm proud of — delivered and in progress.</p>
+        </div>
+
+        <div class="filter-tabs fade-in">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="delivered">✅ Delivered</button>
+          <button class="filter-btn" data-filter="pending">🔄 In Progress</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Windows Upgrade/windows upgrade.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Windows Upgrade/Windows upgrade.webp')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Windows 11 Migration &amp; Workstation Deployment</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Performed full Windows 11 migration across multiple workstations at KeNHA, including driver updates, post-install configuration, and user profile migration with zero data loss.</p>
+              <div class="tags"><span class="tag">Windows 11</span><span class="tag">Migration</span><span class="tag">Deployment</span><span class="tag">KeNHA</span></div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Network setup configuration and troubleshooting/Network setup.jpg')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Network setup configuration and troubleshooting/network configuration.jpg')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Enterprise Network Maintenance &amp; AD Administration</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Maintained regional network infrastructure at KeNHA &mdash; administered Active Directory, managed user accounts, Group Policy, access controls, and ensured minimal downtime.</p>
+              <div class="tags"><span class="tag">Active Directory</span><span class="tag">Group Policy</span><span class="tag">Networking</span><span class="tag">KeNHA</span></div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Microsoft office upgrade and installation/Microsoft office.jpg')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Microsoft office upgrade and installation/Upgrade-Microsoft-Office-Step-5.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Microsoft office upgrade and installation/Upgrade-Microsoft-Office-Step-8.webp')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Microsoft Office Upgrade &amp; Activation</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Full upgrade and genuine activation of Microsoft Office suite across multiple workstations, ensuring compliance and productivity.</p>
+              <div class="tags"><span class="tag">MS Office</span><span class="tag">Activation</span><span class="tag">Upgrade</span></div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Onedrive Configuration and data recovery/one drive.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Onedrive Configuration and data recovery/One drive.webp')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>OneDrive Configuration &amp; Data Backup</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Set up and configured OneDrive for automatic cloud backup and recovery, with folder sync and access policies for business users.</p>
+              <div class="tags"><span class="tag">OneDrive</span><span class="tag">Cloud Backup</span><span class="tag">Data Recovery</span></div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Windows Upgrade/windows upgrade.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Windows Upgrade/Windows upgrade.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Windows Upgrade/windows-inplace-upgrade-install-fig03-win10-installation-screens.webp')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Windows Upgrade &amp; Configuration</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Upgraded client machines to the latest Windows version with full post-install configuration, driver updates, and performance tuning.</p>
+              <div class="tags"><span class="tag">Windows</span><span class="tag">Upgrade</span><span class="tag">Configuration</span></div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Domain and user account managemnet/OriginalUserManagement.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Domain and user account managemnet/admin-invite-new-user.webp')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Domain and user account managemnet/default-user-account-restrict1.webp')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Domain &amp; User Account Management</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Configured domain environment, created and managed user accounts, set permissions, group policies, and access controls.</p>
+              <div class="tags"><span class="tag">Domain</span><span class="tag">Active Directory</span><span class="tag">User Accounts</span></div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in" data-status="delivered">
+            <div class="project-thumb">
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Portfolio Creation/portfolio.jpg')"></div>
+              <div class="proj-slide" style="background-image:url('asset/images/Featured Projects/Portfolio Creation/Portfolio.jpg')"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Web Portfolio Creation</h3>
+                <span class="status-badge delivered">Delivered</span>
+              </div>
+              <p>Designed and developed a fully responsive professional portfolio website for a client, deployed and live on GitHub Pages.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="no-projects-msg" id="no-pending-msg" hidden>
+          <p>🎉 No projects currently in progress — all work has been delivered!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title">Let's Work <span>Together</span></h2>
+          <p class="section-sub">Open to freelance projects, collaborations, and full-time opportunities.</p>
+        </div>
+        <div class="contact-wrap fade-in">
+          <div class="contact-info">
+            <p>Fill out the form and I'll get back to you within 24 hours.</p>
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div class="icon">📧</div>
+                <a href="mailto:elviskadeiza427@gmail.com?subject=Project%20Inquiry" class="contact-link">elviskadeiza427@gmail.com</a>
+              </div>
+              <div class="contact-detail">
+                <div class="icon">📍</div>
+                <span>Nairobi, Kenya</span>
+              </div>
+              <div class="contact-detail">
+                <div class="icon">📞</div>
+                <div class="phone-actions">
+                  <a href="https://wa.me/254714885485?text=Hi%20Elvis%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="phone-btn whatsapp">💬 WhatsApp</a>
+                  <a href="tel:+254714885485" class="phone-btn call">📱 Call</a>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="icon">🕐</div>
+                <span>Mon – Fri, 9am – 6pm EAT</span>
+              </div>
+            </div>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Full Name</label>
+                <input type="text" id="f-name" name="name" placeholder="Your name" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email Address</label>
+                <input type="email" id="f-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-subject">Subject</label>
+              <input type="text" id="f-subject" name="subject" placeholder="What is this about?" required>
+            </div>
+            <div class="form-group">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <a id="email-btn" href="mailto:elviskadeiza427@gmail.com" class="btn btn-primary">📧 Send Email</a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <a href="#hero" class="nav-logo footer-brand">
+        <img src="asset/images/kadeiza.jpeg" alt="Elvis Kadeiza" class="nav-logo-img">
+        <span class="brand-name">Elvis <span class="brand-accent">Kadeiza</span></span>
+      </a>
+      <p class="footer-copy">&copy; 2026 Elvis Kadeiza. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/kadeiza_69" target="_blank" rel="noopener noreferrer" class="social-btn instagram" aria-label="Follow Elvis Kadeiza on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="social-dot" cx="17.5" cy="6.5" r="1"></circle></svg>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61593257517613" target="_blank" rel="noopener noreferrer" class="social-btn facebook" aria-label="Follow Elvis Kadeiza on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4h-2a3 3 0 0 0-3 3v2H9v3h3v7h3v-7h2.5l.5-3H15V7a1 1 0 0 1 1-1h1V4z"></path></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/kadeiza-elvis" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" aria-label="Follow Elvis Kadeiza on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5V18"></path><path d="M6.5 6.5h.01"></path><path d="M10.5 18v-8.5"></path><path d="M10.5 13.25c0-2.2 1.35-3.75 3.4-3.75 2.35 0 3.6 1.55 3.6 4.5V18"></path></svg>
+        </a>
+        <a href="https://www.tiktok.com/@e.kadeiza" target="_blank" rel="noopener noreferrer" class="social-btn tiktok" aria-label="Follow Elvis Kadeiza on TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4v9.25a3.75 3.75 0 1 1-3-3.68"></path><path d="M14.5 4c.7 2.25 2.1 3.6 4.5 3.9"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modal-experience">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h2>Work Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <span class="tl-date">Feb 2026 – Present</span>
+            <h4>IT Intern</h4>
+            <p class="tl-org">🏢 Kenya National Highways Authority (KeNHA)</p>
+            <p>Managing user accounts, OS installation, domain configuration, network printers, hardware/software setup, end-user support, and website development using HTML, CSS, PHP, and JavaScript.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <span class="tl-date">Nov 2025 – Jan 2026</span>
+            <h4>IT Intern</h4>
+            <p class="tl-org">🏢 Computer Revolution Africa Group (CRA Group)</p>
+            <p>Supported Microsoft 365 deployment, user account management, OneDrive cloud backup implementation, network troubleshooting, and IT operations documentation.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <span class="tl-date">May 2024 – Aug 2024</span>
+            <h4>ICT Industrial Attachment</h4>
+            <p class="tl-org">🏢 Kenya National Highways Authority (KeNHA)</p>
+            <p>Installed and configured Windows and Linux OS, supported Active Directory user management, network troubleshooting, IT asset management, and documentation.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <span class="tl-date">May 2023 – Aug 2023</span>
+            <h4>ICT Industrial Attachment</h4>
+            <p class="tl-org">🏢 Egerton University ICT Department</p>
+            <p>Provided technical support for staff and students, assisted in hardware setup, software installation, data backup and recovery, and maintained IT inventory and user access records.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <span class="tl-date">Sept 2021 – Oct 2025</span>
+            <h4>BSc Information Technology</h4>
+            <p class="tl-org">🎓 Kirinyaga University — Second Class Honours (Lower Division)</p>
+            <p>Studied networking, systems administration, web development, database management, and IT security.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-projects-done">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h2>Projects Overview</h2>
+      <div class="modal-project-list">
+        <div class="modal-project-row"><span>🖥️ Windows 11 Migration &amp; Workstation Deployment</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>🌐 Enterprise Network Maintenance &amp; AD Administration</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>🖥️ Microsoft Office Upgrade &amp; Activation</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>☁️ OneDrive Configuration &amp; Data Backup</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>🪟 Windows Upgrade &amp; Configuration</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>👥 Domain &amp; User Account Management</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>🌐 Web Portfolio Creation</span><span class="status-badge delivered">Delivered</span></div>
+        <div class="modal-project-row"><span>📣 Social Media Setup &amp; Management</span><span class="status-badge pending">In Progress</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-clients">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h2>Happy Clients</h2>
+      <div class="modal-project-list">
+        <div class="modal-project-row"><span>🏢 Kenya National Highways Authority</span><span class="tl-date">IT Internship</span></div>
+        <div class="modal-project-row"><span>🏢 Computer Revolution Africa Group</span><span class="tl-date">IT Internship</span></div>
+        <div class="modal-project-row"><span>🏫 Egerton University ICT Dept.</span><span class="tl-date">Industrial Attachment</span></div>
+        <div class="modal-project-row"><span>👤 Individual Client</span><span class="tl-date">Web Portfolio</span></div>
+        <div class="modal-project-row"><span>🏫 Student Client</span><span class="tl-date">Academic Writing</span></div>
+        <div class="modal-project-row"><span>🏢 Small Business</span><span class="tl-date">Marketing Website</span></div>
+        <div class="modal-project-row"><span>🖥️ Office Client</span><span class="tl-date">Hardware &amp; Software Setup</span></div>
+        <div class="modal-project-row"><span>🔌 Business Client</span><span class="tl-date">Network Configuration</span></div>
+        <div class="modal-project-row"><span>📄 Job Seeker</span><span class="tl-date">ATS CV Writing</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+
+  <script src="asset/js/script.js"></script>
+</body>
+</html>

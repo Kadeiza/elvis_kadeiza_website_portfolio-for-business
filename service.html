@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Elvis Kadeiza</title>
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="container">
+      <a href="index.html" class="nav-logo"><img src="asset/images/kadeiza.jpeg" alt="Elvis Kadeiza" class="nav-logo-img"><span class="brand-name">Elvis <span class="brand-accent">Kadeiza</span></span></a>
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="theme-toggle-wrap">
+          <span class="theme-icon">🌙</span>
+          <button class="theme-toggle" aria-label="Toggle theme"></button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <h1>My <span style="color:var(--clr-accent)">Services</span></h1>
+        <p>Practical ICT solutions for individuals and growing businesses.</p>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="filter-tabs" id="service-filters" aria-label="Filter services by category">
+          <button class="filter-btn active" type="button" data-svc="all" aria-pressed="true">All Services</button>
+          <button class="filter-btn" type="button" data-svc="writing" aria-pressed="false">Writing &amp; Docs</button>
+          <button class="filter-btn" type="button" data-svc="academic" aria-pressed="false">Academic</button>
+          <button class="filter-btn" type="button" data-svc="web" aria-pressed="false">Web &amp; Digital</button>
+          <button class="filter-btn" type="button" data-svc="technical" aria-pressed="false">Technical Support</button>
+          <button class="filter-btn" type="button" data-svc="software" aria-pressed="false">Software</button>
+          <button class="filter-btn" type="button" data-svc="hardware" aria-pressed="false">Hardware</button>
+          <button class="filter-btn" type="button" data-svc="networking" aria-pressed="false">Networking</button>
+        </div>
+
+        <div class="services-grid" id="services-grid" aria-live="polite">
+          <article class="service-card page-service-card" data-svc="writing">
+            <div class="service-icon">📄</div>
+            <span class="svc-category-badge writing">Writing &amp; Docs</span>
+            <h3>ATS CV Writing</h3>
+            <p>Professionally written, ATS-friendly CVs tailored to your target role and industry.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="writing">
+            <div class="service-icon">📋</div>
+            <span class="svc-category-badge writing">Writing &amp; Docs</span>
+            <h3>ICT Documentation</h3>
+            <p>Clear user manuals, SOPs, technical guides, project reports, and network documentation.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="academic">
+            <div class="service-icon">🎓</div>
+            <span class="svc-category-badge academic">Academic</span>
+            <h3>Academic Support</h3>
+            <p>Support with research, proofreading, formatting, referencing, and presentations.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="web">
+            <div class="service-icon">🌐</div>
+            <span class="svc-category-badge web">Web &amp; Digital</span>
+            <h3>Web Development</h3>
+            <p>Custom, fast, and scalable websites built with modern technologies tailored to your business needs.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="web">
+            <div class="service-icon">📣</div>
+            <span class="svc-category-badge web">Web &amp; Digital</span>
+            <h3>Social Media Marketing</h3>
+            <p>Content strategy, scheduling, audience growth, and performance reporting for your brand.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="technical">
+            <div class="service-icon">🛠️</div>
+            <span class="svc-category-badge technical">Technical Support</span>
+            <h3>Technical &amp; Remote Support</h3>
+            <p>Reliable help with system setup, troubleshooting, updates, and everyday IT issues.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="software">
+            <div class="service-icon">💿</div>
+            <span class="svc-category-badge software">Software</span>
+            <h3>OS &amp; Software Installation</h3>
+            <p>Windows, Linux, productivity suites, and development tools installed and configured correctly.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="software">
+            <div class="service-icon">🗄️</div>
+            <span class="svc-category-badge software">Software</span>
+            <h3>Data Backup &amp; Recovery</h3>
+            <p>Practical cloud and local backup solutions, plus recovery support for lost data.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="hardware">
+            <div class="service-icon">🖥️</div>
+            <span class="svc-category-badge hardware">Hardware</span>
+            <h3>Hardware Setup &amp; Upgrades</h3>
+            <p>Installation and configuration for PCs, laptops, printers, peripherals, and workstations.</p>
+          </article>
+          <article class="service-card page-service-card" data-svc="networking">
+            <div class="service-icon">🔌</div>
+            <span class="svc-category-badge networking">Networking</span>
+            <h3>Network Setup &amp; Troubleshooting</h3>
+            <p>LAN and Wi-Fi setup, router and switch configuration, and reliable network troubleshooting.</p>
+          </article>
+        </div>
+        <p class="no-services-msg" id="no-services-msg" hidden>No services found in this category.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Elvis Kadeiza. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="asset/js/script.js"></script>
+</body>
+</html>
